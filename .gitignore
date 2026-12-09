@@ -1,0 +1,17 @@
+# Original and converted raw datasets
+dataset/*.xlsx
+dataset/*.xls
+dataset/*.csv
+
+# Temporary and backup files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Python cache (if needed later)
+__pycache__/
+*.pyc
