@@ -119,3 +119,35 @@ the relationship.
 ## EDA status
 EDA checks completed based on the query outputs recorded during the project.
 No source rows have been deleted or updated.
+
+### Duplicate Record Investigation
+
+- Exact duplicate groups: 4,879
+- Rows belonging to duplicate groups: 10,147
+- Extra repeated rows: 5,268
+
+Investigation of invoice 555524 revealed repeated product records
+with identical transaction details. However, the dataset does not
+provide a unique transaction-line identifier.
+
+Removing these records could incorrectly reduce recorded sales
+quantity and revenue.
+
+Decision: All records are retained in the cleaned table.
+Repeated records are documented as potential duplicates rather
+than confirmed errors.
+
+
+### Product Revenue Analysis – After Invoice Cancellations
+
+Product revenue was recalculated by including both positive sales and negative quantities from cancelled invoices. This allows recorded cancellation values to offset their original sales.
+
+Key findings:
+- Regency Cake Stand 3 Tier ranked first, generating £164,762.19 in net revenue.
+- White Hanging Heart T-Light Holder ranked second, generating £99,846.98.
+- Small Popcorn Holder recorded the highest net quantity among the top 10 products, with 56,450 units.
+- PAPER CRAFT, LITTLE BIRDIE (StockCode 23843) was excluded from the top 10 after its original sale of £168,469.60 was offset by an exact cancellation.
+
+**Business interpretation:** Product performance should be evaluated after accounting for recorded cancellations. Ranking products using only positive sales can overstate revenue when transactions are subsequently cancelled.
+
+**Metric limitation:** This analysis accounts for cancellation invoices but excludes non-cancelled negative-quantity operational adjustments.

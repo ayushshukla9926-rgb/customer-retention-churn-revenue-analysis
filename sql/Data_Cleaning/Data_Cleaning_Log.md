@@ -212,4 +212,4 @@ The next phase will focus on preparing reliable sales and customer-level dataset
 https://archive.ics.uci.edu/dataset/352/online+retail
 
 **Dataset Licence:** CC BY 4.0  
-https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/ अभी तो डाटा एक्सपोरेशन है ना? ये सट्प किया था स्लो काम करता कौन सी free in day, table create me so
